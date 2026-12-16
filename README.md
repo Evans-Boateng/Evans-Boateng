@@ -5,7 +5,7 @@ Full-Stack developer
 ----------------
 
 * 🤝  I'm open to collaborating on Projects
-* I'm currently working on Spark&Twine, building a mobile application where users can connect with others and also implement an event feature allowing users to book events directly within the application. 
+* I'm a software engineer interested in distributed systems and building infrastructure behind systems.
 
 ### Skills
 
